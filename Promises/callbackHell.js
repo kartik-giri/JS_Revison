@@ -116,3 +116,14 @@ handleCallBackHell(1000).then(()=>{
 }).then(()=>{
     console.log("new run after 5 sec");
 }) 
+
+
+const handleCallBackHelll = (sec)=>{
+    return new Promise((res, rej)=>{
+        return setTimeout(res, sec)
+    })
+}
+
+handleCallBackHelll(1000).then(()=>{
+    console.log("hi")
+})

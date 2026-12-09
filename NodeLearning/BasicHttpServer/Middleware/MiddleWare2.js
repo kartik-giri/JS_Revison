@@ -1,6 +1,9 @@
 const express = require('express');
 const app = express();
 
+/*
+The middleware is the special function which have the accces to req, res object and can modify the re, res obje , run th enext middleware in the cycle and execute any code and terminate the req res cycle.
+*/
 app.use(express.json()); //express.json()-> returns a functions which is passed as argument. And it parses the json to javascript object.
 
 let count =0;

@@ -174,6 +174,8 @@ app.get("/todos", auth, async (req, res) => {
 
 app.listen(3000);
 
+//In MongoDB, populate() is a Mongoose method that lets you retrieve referenced documents from another collection.
+//The result of get todos will have todos along witht the whole userId refer document from user collection.
 /*
 {
     "userEmail": "John@gmail.com",
