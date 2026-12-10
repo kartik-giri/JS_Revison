@@ -9,6 +9,7 @@ const App = () => {
   //array of PostComponent
   const postComponents = post.map((posts)=>{
     //name, subtitle, time, image, description
+    //Props is the way to sedn data from parent compeont to child component.
     return <PostComponent name={posts.name} subtitle={posts.subtitle} time={posts.time} image ={posts.image} description={posts.description} />
   })
   const addPost =()=>{
